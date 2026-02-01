@@ -1,0 +1,269 @@
+/* house.css */
+
+/* Header Section Styling */
+.header-section {
+    padding: 15px 0;
+    border-bottom: 2px solid #001e52; /* Navy Blue Line */
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.page-title {
+    font-size: 2rem; /* Title size */
+    font-weight: bold;
+    color: #001e52; /* Navy Blue */
+    margin: 0;
+}
+
+.btn-add-house {
+    background-color: #001e52; /* Navy Blue */
+    color: #fff; /* White text */
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-add-house i {
+    margin-right: 8px; /* Space between icon and text */
+}
+
+.btn-add-house:hover {
+    background-color: #ffc600; /* Yellow on hover */
+    color: #333; /* Dark text color */
+}
+
+/* Summary and Overview Section */
+.summary-overview {
+    margin-top: 20px;
+}
+
+.section-title {
+    color: #001e52; /* Navy Blue */
+    margin-bottom: 20px;
+}
+
+.summary-card {
+    background-color: #fff;
+    padding: 15px;
+    border: 1px solid #eaeaea;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    flex-grow: 1; /* Ensures equal height within a column */
+    justify-content: center;
+    align-items: center;
+    padding-top: 30px;
+}
+
+.summary-card-2 {
+    background-color: #fff;
+    padding: 15px;
+    border: 1px solid #eaeaea;
+    border-radius: 8px;
+    text-align: left; /* Align text to the left */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: center; /* Align icon and text vertically */
+    gap: 15px; /* Space between icon and text */
+    flex-grow: 1; /* Ensures equal height within a column */
+}
+
+/* Icon Container Styling */
+.icon-container {
+    font-size: 2rem; /* Icon size */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background-color: #eaeaea; /* Light gray background */
+    border-radius: 50%; /* Circular icon container */
+    flex-shrink: 0; /* Prevent icon from resizing */
+    color: #001e52; /* Navy Blue color for the icons */
+}
+
+/* Text Container Styling */
+.text-container h4 {
+    font-size: 1.25rem;
+    color: #001e52; /* Navy Blue */
+    margin: 0;
+    padding-left: 20px;
+}
+
+.text-container p {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #28a745; /* Green for the value */
+    margin: 5px 0 0; /* Space between heading and value */
+    padding-left: 20px;
+}
+
+.summary-value {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #28a745; /* Green */
+}
+
+/* House Map Section */
+.house-map-section {
+    margin-top: 20px;
+}
+
+#houseMap {
+    height: 500px;
+    width: 100%;
+    border: 2px solid #001e52;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* House Management Table */
+.house-table-section {
+    margin-top: 20px;
+}
+
+.house-record-table {
+    margin-top: 20px;
+}
+
+.table {
+    border-collapse: separate; /* Allows rounded borders */
+    border-spacing: 0; /* No spacing between cells */
+    border-radius: 10px; /* Rounds the outer border */
+    overflow: hidden; /* Ensures the table respects the rounded border */
+    background-color: #fff; /* White background for table */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Adds shadow for depth */
+}
+
+.table th, .table td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.table th {
+    background-color: #001e52; /* Navy Blue */
+    color: #fff;
+}
+
+.table a {
+    text-decoration: none;
+    color: #007bff;
+}
+
+.table a:hover {
+    text-decoration: underline;
+}
+
+/* Badge Styling */
+.badge {
+    font-size: 0.9rem;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.bg-success {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.bg-warning {
+    background-color: #ffc107;
+    color: #fff;
+}
+
+.bg-danger {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+/* Button Styling */
+.btn1 {
+    padding: 5px 10px;
+    font-size: 0.9rem;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-info {
+    background-color: #17a2b8;
+    color: #fff;
+}
+
+.btn-info:hover {
+    background-color: #138496;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+}
+
+.btn-primary {
+    background-color: #001e52;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #ffc600;
+    color: #001e52;
+}
+
+/* Add House Modal Styling */
+.modal-header {
+    background-color: #001e52;
+    color: #fff;
+}
+
+.modal-title {
+    font-weight: bold;
+}
+
+.modal-body label {
+    font-weight: 600;
+    color: #001e52;
+}
+
+.modal-body .form-control {
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+/* Tabs Styling */
+.map-tabs {
+    margin-bottom: 20px;
+}
+
+.map-tabs .nav-link.active {
+    background-color: #001e52;
+    color: #fff;
+}
+
+.map-tabs .nav-link {
+    color: #001e52;
+}
+
+@media (max-width: 1200px) {
+    .top-bar {
+        left: 0;
+        width: 100%;
+    }
+
+    #houseMap {
+        height: 300px;
+    }
+}

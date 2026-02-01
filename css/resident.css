@@ -1,0 +1,242 @@
+/* Resident Management Page */
+.main-content {
+    padding-top: 10px;
+    padding-bottom: 70px;
+}
+
+.header-section {
+    padding: 15px 0;
+    border-bottom: 2px solid #001e52; /* Navy Blue Line */
+    width: 100%;
+}
+
+.page-title {
+    font-size: 2rem; /* Title size */
+    font-weight: bold;
+    color: #001e52; /* Navy Blue */
+    margin: 0;
+}
+
+.btn-add-resident {
+    background-color: #001e52; /* Navy Blue */
+    color: #fff; /* White text */
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-add-resident i {
+    margin-right: 8px; /* Space between icon and text */
+}
+
+.btn-add-resident:hover {
+    background-color: #ffc600; /* Yellow on hover */
+    color: #333; /* Dark text color */
+}
+
+
+/* Modal Styles */
+.modal-dialog {
+    max-width: 900px;
+}
+
+.modal-content {
+    display: block; /* Set the content to block to prevent flex */
+}
+
+.modal-body {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.modal-body .col-md-6 {
+    width: 48%;
+}
+
+.modal-body .vr {
+    border-left: 1px solid #ddd;
+    height: 100%;
+    margin: 0 20px;
+}
+
+/* Form Styles */
+form {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+form .form-group {
+    margin-bottom: 15px;
+}
+
+form label {
+    font-weight: 600;
+}
+
+/* Table Styles */
+.table-bordered {
+    border: 1px solid #dee2e6;
+}
+
+.table th, .table td {
+    text-align: center;
+    padding: 12px;
+}
+
+.table th {
+    background-color: #001e52; /* Navy Blue */
+    color: #fff;
+}
+
+.table td a {
+    color: #007bff;
+}
+
+.table td a:hover {
+    text-decoration: underline;
+}
+
+/* Button Styling - Download Excel Template */
+.btn-info {
+    background-color: #001e52; /* Navy Blue */
+    color: #fff; /* White text */
+    font-weight: 600;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-info:hover {
+    background-color: #ffc600; /* Yellow on hover */
+    color: #333; /* Dark text color */
+}
+
+/* Filter Section */
+.filter-section h4 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.filter-section .form-group {
+    margin-bottom: 15px;
+}
+
+.filter-section label {
+    font-weight: 600;
+}
+
+/* Form Control Styling for Dropdowns */
+.form-control {
+    border-radius: 8px;
+    padding: 10px;
+    border: 1px solid #001e52; /* Navy Blue border */
+    background-color: #fff; /* White background */
+    color: #001e52; /* Navy Blue text */
+    font-weight: 600;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Pagination Styling */
+.pagination {
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.pagination .page-item {
+    margin: 0 5px;
+}
+
+.pagination .page-link {
+    background-color: #001e52;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 8px 15px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.pagination .page-link:hover {
+    background-color: #ffc600; /* Yellow on hover */
+    color: #333; /* Dark text color */
+}
+
+.pagination .active .page-link {
+    background-color: #ffc600;
+    color: #333;
+}
+
+.pagination .disabled .page-link {
+    background-color: #ddd;
+    color: #aaa;
+}
+
+/* Button Styling for Edit and Delete */
+.btn-edit {
+    background-color: #001e52; /* Navy Blue */
+    color: #fff; /* White text */
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-edit:hover {
+    background-color: #ffc600; /* Yellow on hover */
+    color: #333; /* Dark text color */
+}
+
+.btn-delete {
+    background-color: #dc3545; /* Red color */
+    color: #fff; /* White text */
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-delete:hover {
+    background-color: #ffc600; /* Yellow on hover */
+    color: #333; /* Dark text color */
+}
+
+/* Overdue Flag */
+.badge {
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* Overdue Flag - Red */
+.badge.bg-danger {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Paid Flag - Green */
+.badge.bg-success {
+    background-color: #28a745;
+    color: white;
+}
+
+/* N/A Flag - Gray */
+.badge.bg-secondary {
+    background-color: #6c757d; /* Bootstrap secondary gray color */
+    color: white;
+}
+
+
+
